@@ -17,8 +17,8 @@ Paralegal Soluções<br/>
 https://paralegalsolucoes.com.br<br/>
 Sistema web de gestão de processos jurídicos. Projeto profissional, com foco em usabilidade, integração com APIs externas e arquitetura escalável em Next.js.<br/>
 
-Aprender - Trilha Digital
-https://github.com/CleitonTorres/escoteirodev-piloto
+Aprender - Trilha Digital<br/>
+https://github.com/CleitonTorres/escoteirodev-piloto<br/>
 Plataforma de aprendizagem do 19º Grupo Escoteiro Coqueiral. As trilhas de Informática Básica e Programação Básica combinam teoria ilustrada, digitação, simuladores, atividades avaliadas e registros no guia ou diário do aluno.
 
 📱 Mobile (Expo / React Native)<br/>
