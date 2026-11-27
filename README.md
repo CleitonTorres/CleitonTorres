@@ -17,6 +17,10 @@ Paralegal Soluções<br/>
 https://paralegalsolucoes.com.br<br/>
 Sistema web de gestão de processos jurídicos. Projeto profissional, com foco em usabilidade, integração com APIs externas e arquitetura escalável em Next.js.<br/>
 
+Aprender - Trilha Digital
+https://github.com/CleitonTorres/escoteirodev-piloto
+Plataforma de aprendizagem do 19º Grupo Escoteiro Coqueiral. As trilhas de Informática Básica e Programação Básica combinam teoria ilustrada, digitação, simuladores, atividades avaliadas e registros no guia ou diário do aluno.
+
 📱 Mobile (Expo / React Native)<br/>
 Biblioteca Escoteira<br/>
 https://play.google.com/store/apps/details?id=br.com.bibliotecaescoteira2&pcampaignid=web_share<br/>
@@ -34,7 +38,7 @@ Projeto voluntário com aulas introdutórias de HTML, CSS e JavaScript voltadas 
 ⛏️Serviço<br/>
 Servidor Ubuntu infra e desenvolvimento.<br/>
 Iniciando estudos com servidores Ubuntu e Docker alguns projetos listados acima já consomem serviços criados por mim em um servidor Ubuntu caseiro. Integração com Github e webhooks para automatizar deploys.<br/>
-https://www.uisolucoes.com.br/<br/>
+Desabilitado no momento - https://www.uisolucoes.com.br/<br/>
 
 
 🧠 Tecnologias e Competências<br/>
